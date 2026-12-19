@@ -1,0 +1,14 @@
+# build outputs
+dist/
+out/
+oscillators/*/build/
+oscillators/*/*.mnlgxdunit
+harness/render
+
+# dropped in the repo root by Korg's Docker container (it uses /workspace as $HOME)
+/.profile
+/.bash_history
+/.sudo_as_admin_successful
+/.minilogue-xd.env_backup/
+
+.DS_Store

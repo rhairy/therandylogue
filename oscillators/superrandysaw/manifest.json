@@ -1,0 +1,18 @@
+{
+    "header" :
+    {
+        "platform" : "minilogue-xd",
+        "module" : "osc",
+        "api" : "1.1-0",
+        "dev_id" : 0,
+        "prg_id" : 0,
+        "version" : "1.0-0",
+        "name" : "superrandysaw",
+        "num_param" : 3,
+        "params" : [
+            ["Curve",  0, 100, "%"],
+            ["Phase",  0,   1, ""],
+            ["Sub",    0, 100, "%"]
+          ]
+    }
+}
